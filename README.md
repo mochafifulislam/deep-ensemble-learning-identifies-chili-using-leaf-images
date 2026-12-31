@@ -1,4 +1,4 @@
-# 🌶️ Deep Ensemble Learning for Chili Variety Identification Using Leaf Images
+# 🌶️ Deep Ensemble Learning Identifies Chili Using Leaf Images
 
 [![Conference](https://img.shields.io/badge/IC3INA-2026-blue.svg)](https://ic3ina.org/)
 [![Method](https://img.shields.io/badge/Method-ResNet18%20%2B%20StackingClassifier-green.svg)]()
